@@ -1,6 +1,6 @@
 ## About
 
-This website optimization repository is the second project of the Udacity's Front-End Web Developer Nanodegree program.
+This is the second project of the Udacity's Front-End Web Developer Nanodegree program.
 
 The purpose of this project was to create an online resume using JavaScript to auto-generate a resume without having to input that data into HTML.
 
